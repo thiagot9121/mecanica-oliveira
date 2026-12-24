@@ -11,6 +11,10 @@ serviceForm?.addEventListener('submit', (event) => {
   const message = `Olá, Mecânica Oliveira.\n\nServiço: ${service}\nProblema: ${problem || 'Gostaria de apresentar o problema para avaliação.'}\nPeça/equipamento: ${equipment || 'Ainda vou informar na conversa.'}`;
   preparedMessage.textContent = message;
   preview.hidden = false;
+  const whatsappMessage = document.querySelector('#whatsapp-message');
+  if (whatsappMessage) {
+    whatsappMessage.href = `https://wa.me/5511999019000?text=${encodeURIComponent(message)}`;
+  }
   preview.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 });
 
@@ -19,7 +23,20 @@ document.querySelector('#copy-message')?.addEventListener('click', async () => {
     await navigator.clipboard.writeText(preparedMessage.textContent);
     copyStatus.textContent = 'Mensagem copiada.';
   } catch (error) {
-    copyStatus.textContent = 'Não foi possível copiar automaticamente.';
+    const area = document.createElement('textarea');
+    area.value = preparedMessage.textContent;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    try {
+      document.execCommand('copy');
+      copyStatus.textContent = 'Mensagem copiada.';
+    } catch (fallbackError) {
+      copyStatus.textContent = 'Selecione o texto da mensagem para copiar.';
+    }
+    area.remove();
   }
 });
 
