@@ -1,0 +1,88 @@
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
+html{scroll-padding-top:88px}
+.header{backdrop-filter:blur(10px)}
+.hero{isolation:isolate}
+.hero h1{max-width:820px;text-wrap:balance}
+.hero-copy{max-width:580px}
+.button,.problem-card,.gallery-trigger,.accordion button{transition:transform .22s var(--ease),border-color .22s,background .22s,color .22s}
+.button:hover,.problem-card:hover{transform:translateY(-2px)}
+.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px}
+.problem-card{min-height:170px;padding:26px;border:1px solid #dadad4;background:#f8f8f5;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.problem-card:before{content:"";width:38px;height:3px;background:var(--orange);margin-bottom:26px}
+.problem-card strong{font-family:"Barlow Condensed",sans-serif;font-size:24px;text-transform:uppercase;line-height:1.05}
+.problem-card span{color:var(--muted);font-size:13px;margin-top:14px}
+.problem-card:hover{border-color:var(--orange);box-shadow:0 14px 34px rgba(23,26,29,.08)}
+.problem-cta{margin-top:18px;background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:24px 28px}
+.problem-cta p{max-width:720px;margin:0;color:#d4d6d7}
+.pre-contact{background:var(--paper)}
+.pre-contact-grid{display:grid;grid-template-columns:.75fr 1fr .9fr;gap:38px;align-items:start}
+.pre-contact-copy h2,.faq h2{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:58px;line-height:.95;margin:16px 0}
+.pre-contact-copy>p:last-child{color:var(--muted)}
+.service-form{background:white;border:1px solid #ddd;border-top:3px solid var(--orange);padding:26px;display:grid;gap:10px}
+.service-form label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;margin-top:6px}
+.service-form input,.service-form select,.service-form textarea{width:100%;border:1px solid #d7d7d2;background:white;padding:12px 13px;font:inherit;color:var(--ink);outline:none}
+.service-form input:focus,.service-form select:focus,.service-form textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(226,101,37,.12)}
+.service-form textarea{resize:vertical}
+.service-form .button{margin-top:8px;border:0;cursor:pointer;width:100%}
+.message-preview{background:var(--ink);color:white;padding:26px;border-top:3px solid var(--orange)}
+.message-preview small{color:var(--orange);font-weight:800;letter-spacing:1.5px}
+.message-preview p{line-height:1.55;white-space:pre-line}
+.message-actions{display:flex;gap:8px;flex-wrap:wrap}
+.message-actions .button{height:46px;padding:0 14px;border:0;cursor:pointer}
+.button-outline{border:1px solid rgba(255,255,255,.5)!important;background:transparent}
+.copy-status{display:block;min-height:20px;margin-top:10px;color:#b9bdc0;font-size:12px}
+.faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px}
+.accordion{border-top:1px solid #d4d4cf}
+.accordion article{border-bottom:1px solid #d4d4cf}
+.accordion button{width:100%;min-height:72px;border:0;background:none;color:var(--ink);display:flex;align-items:center;justify-content:space-between;text-align:left;padding:16px 0;font-weight:800;cursor:pointer}
+.accordion button b{color:var(--orange);font-size:26px;line-height:1}
+.accordion article p{display:none;color:var(--muted);padding:0 44px 20px 0;margin:0}
+.accordion article.open p{display:block}
+.accordion article.open button b{transform:rotate(45deg)}
+.gallery-trigger{width:100%;height:100%;border:0;padding:0;cursor:zoom-in;overflow:hidden}
+.gallery-trigger:hover{transform:scale(.995)}
+.lightbox[hidden]{display:none}
+.lightbox{position:fixed;z-index:1000;inset:0;background:rgba(10,12,13,.94);display:flex;align-items:center;justify-content:center;color:white;padding:60px}
+.lightbox-content{width:min(900px,70vw);max-height:82vh;text-align:center}
+.lightbox-content .photo-placeholder{height:min(66vh,620px)}
+.lightbox-content p{margin:12px 0 0;color:#d4d6d7}
+.lightbox-close,.lightbox-prev,.lightbox-next{position:absolute;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:white;width:48px;height:48px;font-size:28px;cursor:pointer}
+.lightbox-close{right:24px;top:24px}.lightbox-prev{left:24px}.lightbox-next{right:24px}
+.floating-contact{position:fixed;z-index:40;right:22px;bottom:22px;height:52px;border-radius:28px;background:var(--orange);color:white;display:flex;align-items:center;gap:9px;padding:0 17px 0 8px;box-shadow:0 8px 25px rgba(0,0,0,.24);font-size:12px}
+.floating-contact span{width:36px;height:36px;border-radius:50%;background:white;color:var(--orange);display:grid;place-items:center;font-size:17px}
+.map-note{border:1px solid rgba(255,255,255,.25);padding:10px 14px;margin-top:18px;color:#b9bdc0;font-size:11px;text-transform:uppercase}
+.service-card{transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
+.service-card:hover{transform:translateY(-4px);border-color:#cfcfc8;box-shadow:0 18px 38px rgba(23,26,29,.08)}
+.team-list article{transition:padding-left .2s,background .2s}
+.team-list article:hover{padding-left:10px;background:rgba(226,101,37,.05)}
+
+@media(max-width:980px){
+  .problem-grid{grid-template-columns:repeat(2,1fr)}
+  .pre-contact-grid{grid-template-columns:1fr 1fr}
+  .pre-contact-copy{grid-column:span 2}
+  .message-preview{grid-column:span 2}
+  .faq-grid{grid-template-columns:1fr;gap:30px}
+  .lightbox-content{width:min(820px,78vw)}
+}
+@media(max-width:680px){
+  .problem-grid{grid-template-columns:1fr}
+  .problem-card{min-height:145px}
+  .problem-cta{align-items:flex-start;flex-direction:column;padding:22px}
+  .problem-cta .button{width:100%}
+  .pre-contact-grid{grid-template-columns:1fr;gap:22px}
+  .pre-contact-copy{grid-column:auto}
+  .pre-contact-copy h2,.faq h2{font-size:43px}
+  .message-preview{grid-column:auto}
+  .message-actions{flex-direction:column}
+  .message-actions .button{width:100%}
+  .accordion button{min-height:64px}
+  .lightbox{padding:52px 12px 24px}
+  .lightbox-content{width:calc(100vw - 24px)}
+  .lightbox-content .photo-placeholder{height:55vh}
+  .lightbox-close{right:12px;top:12px;width:40px;height:40px}
+  .lightbox-prev,.lightbox-next{top:50%;width:40px;height:40px}
+  .lightbox-prev{left:8px}.lightbox-next{right:8px}
+  .floating-contact{width:52px;padding:8px}
+  .floating-contact b{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
