@@ -67,3 +67,14 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'ArrowLeft') showLightbox(currentImage - 1);
   if (event.key === 'ArrowRight') showLightbox(currentImage + 1);
 });
+
+// Jornada visual do conteúdo
+const mainContent = document.querySelector('main');
+const problemsSection = document.querySelector('#problemas');
+const preContactSection = document.querySelector('#pre-atendimento');
+const faqSection = document.querySelector('#faq');
+const contactSection = document.querySelector('#contato');
+
+if (mainContent && problemsSection && preContactSection && faqSection && contactSection) {
+  mainContent.append(problemsSection, preContactSection, faqSection, contactSection);
+}

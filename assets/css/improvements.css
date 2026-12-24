@@ -113,3 +113,49 @@ body{background:var(--white);color:var(--ink)}
   .hero-actions{align-items:stretch}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Composição final da identidade */
+.about{background:var(--navy);color:var(--white)}
+.about .section-heading h2,.about .lead,.about .team-list strong{color:var(--white)}
+.about-copy p:not(.lead),.team-list small{color:#CBD4DA}
+.team-list article{border-top-color:rgba(255,255,255,.18)}
+.team-list article:hover{background:rgba(255,255,255,.055)}
+.about-image,.structure-gallery,.photo-placeholder{border-color:rgba(23,42,58,.16)}
+
+.services{background:var(--paper)}
+.service-card{border:1px solid var(--gray-line);box-shadow:none}
+.service-card.featured{border-top:3px solid var(--navy)}
+.service-card.featured .service-number,.service-card.featured h3{color:var(--navy)}
+
+.differences{background:var(--navy)}
+.differences:before{display:none}
+.pillar-grid article{background:rgba(255,255,255,.025)}
+.pillar-grid h3{color:var(--white)}
+.pillar-grid article>p:last-child{color:#CBD4DA}
+
+.structure{background:var(--white)}
+.equipment-list span{border-color:var(--gray-line);color:var(--navy);background:var(--white)}
+.trust{background:var(--navy-soft);border-top:0}
+.trust-grid>div:last-child{border-left-color:var(--navy)}
+
+.gallery{background:var(--white)}
+.gallery-grid{border:0}
+.gallery-item{background:var(--navy-soft)}
+
+.problems{background:var(--navy);color:var(--white)}
+.problems .section-heading h2,.problems .section-heading .split>p,.problems .section-heading>div>.eyebrow{color:var(--white)}
+.problems .eyebrow.dark{color:#CBD4DA}
+.problem-card{background:var(--white);border:1px solid rgba(255,255,255,.12)}
+.problem-card strong{color:var(--navy)}
+.problem-card span{color:var(--muted)}
+.problem-card:before{background:var(--navy-mid)}
+.problem-cta{background:var(--navy-deep);border:1px solid rgba(255,255,255,.12)}
+
+.faq{background:var(--paper)}
+.pre-contact{background:var(--white)}
+.contact{background:var(--navy-deep)}
+.footer{background:#0D1D29}
+
+/* Assinatura da marca limitada aos nomes */
+.brand-script,.footer-brand .brand-script,.hero-brand-script{font-family:"Yellowtail","Lobster","Brush Script MT",cursive!important}
+.brand-script,.footer-brand .brand-script{color:var(--red)!important}
