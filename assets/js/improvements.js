@@ -4,10 +4,6 @@ const preparedMessage = document.querySelector('#prepared-message');
 const copyStatus = document.querySelector('#copy-status');
 
 serviceForm?.addEventListener('submit', (event) => {
-  event.preventEvent;
-});
-
-serviceForm?.addEventListener('submit', (event) => {
   event.preventDefault();
   const service = document.querySelector('#service-type').value;
   const problem = document.querySelector('#problem-description').value.trim();

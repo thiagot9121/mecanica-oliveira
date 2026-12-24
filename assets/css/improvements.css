@@ -1,4 +1,4 @@
-:root{--ease:cubic-bezier(.2,.7,.2,1)}
+:root{--ease:cubic-bezier(.2,.7,.2,1);--ink:#182733;--ink2:#243642;--orange:#c94a64;--paper:#efeee9;--line:#d4d3ce}
 html{scroll-padding-top:88px}
 .header{backdrop-filter:blur(10px)}
 .hero{isolation:isolate}
