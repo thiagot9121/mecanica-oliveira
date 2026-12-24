@@ -16,7 +16,6 @@ Abra `index.html` diretamente no navegador ou use a extensão Live Server no VS 
 ## Antes da publicação
 
 - Confirmar o nome oficial da empresa.
-- Confirmar o número usado no WhatsApp.
 - Confirmar a grafia oficial do endereço.
 - Substituir os placeholders por fotografias reais.
 - Confirmar nome técnico e informações pendentes antes de publicar conteúdos específicos.
